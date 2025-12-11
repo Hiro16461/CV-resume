@@ -1,0 +1,133 @@
+.app {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+}
+
+@media (max-width: 600px) {
+    .app {
+        grid-template-columns: repeat(1,1fr);
+    }
+}
+
+
+.leftContainer,
+.rightContainer,
+.educationInfoRight {
+	margin: 20px auto;
+}
+
+.personalInfo,
+.educationInfo,
+.professionalExperience,
+.personalInfoRight,
+.educationInfoRight,
+.professionalExperienceRight {
+	background-color: white;
+	padding: 50px;
+    border-radius: 20px;
+}
+
+.personalInfo-name,
+.personalInfo-email,
+.personalInfo-phone,
+.personalInfo-submit,
+.educationInfo-school,
+.educationInfo-degree,
+.educationInfo-date,
+.educationInfo-submit,
+.professionalExperience-title,
+.professionalExperience-company,
+.professionalExperience-description,
+.professionalExperience-startDate,
+.professionalExperience-endDate {
+	display: flex;
+	flex-direction: column;
+	padding: 5px;
+}
+
+.personalInfo h1,
+.educationInfo h1,
+.professionalExperience h1 {
+	text-decoration: underline;
+	text-decoration-color: #2980b9;
+}
+
+.personalInfo-phone,
+.educationInfo-date,
+.professionalExperience-endDate {
+	margin-bottom: 10px;
+}
+
+.personalInfo-submit button,
+.educationInfo button,
+.professionalExperience-submit button,
+.professionalExperienceRight button,
+.educationInfoRight button {
+    width: 100%;
+	background-color: #2980b9;
+	padding: 10px;
+	color: white;
+	border: none;
+	border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.personalInfo-submit button:hover,
+.educationInfo button:hover,
+.professionalExperience-submit button:hover,
+.personalInfoRight-edit:hover,
+.professionalExperienceRight-edit:hover, 
+.professionalExperienceRight-delete:hover,
+.educationInfoRight-edit:hover, 
+.educationInfoRight-delete:hover {
+	background-color: #0f4c75;
+}
+
+.educationInfo,
+.professionalExperience {
+	margin-top: 50px;
+}
+
+.personalInfoRight,
+.educationInfoRight,
+.professionalExperienceRight {
+    text-align: center;
+}
+
+.personalInfoRight p,
+.personalInfoRight h3
+.educationInfoRight p,
+.educationInfoRight h3
+.professionalExperienceRight p,
+.professionalExperienceRight h3 {
+    padding: 5px;
+}
+
+.personalInfoRight h3,
+.educationInfoRight h3,
+.professionalExperienceRight h3{
+    color: #2980b9;
+}
+
+.personalInfoRight-edit,
+.educationInfoRight-edit,
+.educationInfoRight-delete,
+.professionalExperienceRight-edit,
+.professionalExperienceRight-delete {
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #2980b9;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.personalInfoRight,
+.educationInfoRight,
+.professionalExperienceRight {
+    inline-size: 300px;
+    overflow-wrap: break-word;
+}
