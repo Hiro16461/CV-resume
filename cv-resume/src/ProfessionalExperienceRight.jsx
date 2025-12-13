@@ -1,14 +1,22 @@
-
-export default function ProfessionalExperienceRight() {
-    return (
-			<div className='professionalExperienceRight'>
-				<h3>Professional Experience</h3>
-				<p>Company Name: 12322111111</p>
-				<p>Job Description: 11@ne.jp</p>
-				<p>Start Date: 12</p>
-				<p>End Date: 12</p>
-				<button className='professionalExperienceRight-edit'>EDIT</button>
-				<button className='professionalExperienceRight-delete'>DELETE</button>
-			</div>
-		);
+export default function ProfessionalExperienceRight({
+	professionalInfo,
+	setProfessionalInfo,
+}) {
+	return (
+		<div className='professionalExperienceRight'>
+			<h3>Professional Experience</h3>
+			<p>Job Title: {professionalInfo.jobTitle}</p>
+			<p>Company Name: {professionalInfo.companyName}</p>
+			<p>Job Description: {professionalInfo.jobDescription}</p>
+			<p>Start Date: {professionalInfo.startDate}</p>
+			<p>End Date: {professionalInfo.endDate}</p>
+			<button className='professionalExperienceRight-edit'>EDIT</button>
+			<button
+				className='professionalExperienceRight-delete'
+				onClick={() => setProfessionalInfo('')}
+			>
+				DELETE
+			</button>
+		</div>
+	);
 }
